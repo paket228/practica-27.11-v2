@@ -1,0 +1,16 @@
+﻿<Window x:Class="kingsman.GlobalPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:kingsman"
+        mc:Ignorable="d"
+        Title="GlobalPage" Height="540" Width="400">
+    <Grid Background="#FF698FC1">
+        <TextBlock HorizontalAlignment="Center" Margin="0,46,0,0" TextWrapping="Wrap" Text="Главная страница" VerticalAlignment="Top" Height="48" Width="229" FontWeight="Bold" FontSize="24" TextAlignment="Center" Foreground="White"/>
+        <Button Content="Услуги" HorizontalAlignment="Center" Margin="0,132,0,0" VerticalAlignment="Top" Height="45" Width="229" Background="#FF87AEE2" BorderBrush="#FF698FC1" FontWeight="Bold" FontSize="20" Foreground="#FF36619A" Click="Button_Click"/>
+        <Button Content="Сотрудники" HorizontalAlignment="Center" Margin="0,208,0,0" VerticalAlignment="Top" Height="45" Width="229" Background="#FF87AEE2" BorderBrush="#FF698FC1" FontSize="20" FontWeight="Bold" Foreground="#FF36619A"/>
+        <Button Content="Клиенты" HorizontalAlignment="Center" Margin="0,284,0,0" VerticalAlignment="Top" Height="45" Width="229" Background="#FF87AEE2" BorderBrush="#FF698FC1" FontSize="20" FontWeight="Bold" Foreground="#FF36619A"/>
+
+    </Grid>
+</Window>

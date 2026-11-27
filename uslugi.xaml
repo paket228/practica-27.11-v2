@@ -1,0 +1,21 @@
+﻿<Window x:Class="kingsman.uslugi"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:kingsman"
+        mc:Ignorable="d"
+        Title="uslugi" Height="500" Width="500">
+    <Grid Background="#FF698FC1">
+        <Image Margin="0,0,273,416" Source="/Image3.png" Stretch="Fill"/>
+        <TextBlock HorizontalAlignment="Left" Margin="288,96,0,0" TextWrapping="Wrap" Text="Введите наименовеание услуги" VerticalAlignment="Top" Height="21" Width="194" TextAlignment="Center"/>
+        <TextBox HorizontalAlignment="Left" Margin="306,122,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="158" Height="24"/>
+        <TextBlock HorizontalAlignment="Left" Margin="301,159,0,0" TextWrapping="Wrap" Text="Введите описание услуги" VerticalAlignment="Top" Height="21" Width="163" RenderTransformOrigin="0.351,0.58" TextAlignment="Center"/>
+        <TextBox HorizontalAlignment="Left" Margin="306,185,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="158" Height="24"/>
+        <TextBlock HorizontalAlignment="Left" Margin="304,221,0,0" TextWrapping="Wrap" Text="Введите цену услуги" VerticalAlignment="Top" Height="21" Width="162" TextAlignment="Center"/>
+        <TextBox HorizontalAlignment="Left" Margin="306,254,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="158" Height="24"/>
+        <TextBlock HorizontalAlignment="Left" Margin="313,292,0,0" TextWrapping="Wrap" Text="Введите тип услуги" VerticalAlignment="Top" Height="22" Width="144" TextAlignment="Center"/>
+        <TextBox HorizontalAlignment="Left" Margin="306,319,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="158" Height="24"/>
+    </Grid>
+
+</Window>
